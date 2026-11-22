@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis gastos de cancha</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Gastos de canchas</h1>
+    </header>
+    <div class="formulario">
+        <form>
+            <div class="fechaa">
+            <label for="fecha">Fecha:</label>
+            <br>
+            <input type="date" id="fecha">
+            </div>
+            <br>
+            <label for="cancha">Cancha</label>
+            <br>
+            <input type="text" id="cancha">
+            <br>
+            <label for="pague">Pague yo</label>
+            <input type="radio" name="pagos" id="pague" value="Yo">
+            <br><label for="precio">Precio</label>
+            <br><input type="number" id="precio">
+            <label for="pagaron">Me pagaron</label>
+            <input type="radio" name="pagos" id="pagaron" value="Me pagaron">
+            <br><label for="quien-pago">Quien pago</label>
+            <br><input type="text" id="quien-pago">
+            <br><button type="submit">GUARDAR</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
