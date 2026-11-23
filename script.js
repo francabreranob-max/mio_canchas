@@ -1,7 +1,6 @@
 let formulario= document.querySelector("form");
 
-let gastos=[];
-formulario.addEventListener("submit",function(event){
+formulario.addEventListener("submit",async function(event){
     event.preventDefault();
     const fecha= document.getElementById("fecha").value;
     const cancha= document.getElementById("cancha").value;
@@ -17,6 +16,15 @@ formulario.addEventListener("submit",function(event){
         quienPago: quienPago
     };
 
-    gastos.push(gasto);
-    console.log(gastos)
+    const respuesta = await fetch('http://127.0.0.1:8000/partidos',{
+        method:'POST',
+        headers:{'Content-type':'application/json'},
+        body:JSON.stringify(gasto)
+    })
+    if (respuesta.ok){
+        alert("Listo, partido guardado")
+        formulario.reset()
+    } else{
+        alert("Hubo un error al guardar el partido")
+    }
 })
