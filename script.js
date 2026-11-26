@@ -11,9 +11,9 @@ formulario.addEventListener("submit",async function(event){
     const gasto={
         fecha: fecha,
         cancha: cancha,
-        precio: precio,
+        precio: pago.value==="Yo" ? precio:null,
         pague: pago.value === "Yo",
-        quienPago: quienPago
+        quienPago: pago.value==="Me pagaron"? quienPago:null
     };
 
     const respuesta = await fetch('http://127.0.0.1:8000/partidos',{
