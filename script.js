@@ -1,5 +1,22 @@
 let formulario= document.querySelector("form");
 
+async function cargar_opciones(endpoint, listaId) {
+    const respuesta = await fetch(`http://127.0.0.1:8000/${endpoint}`);
+    const datos = await respuesta.json();
+    console.log(datos);
+
+    const lista = document.getElementById(listaId);
+    console.log(lista);
+
+    datos.forEach(function(dato) {
+        const opcion = document.createElement("option");
+        opcion.value = dato[1];
+        lista.appendChild(opcion);
+    });
+}
+cargar_opciones("canchas", "lista_canchas");
+cargar_opciones("pagadores", "lista_pagadores");
+
 formulario.addEventListener("submit",async function(event){
     event.preventDefault();
     const fecha= document.getElementById("fecha").value;

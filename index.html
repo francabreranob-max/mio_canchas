@@ -20,7 +20,8 @@
             <br>
             <label for="cancha">Cancha</label>
             <br>
-            <input type="text" id="cancha">
+            <input type="text" id="cancha" list="lista_canchas">
+            <datalist id="lista_canchas"></datalist>
             <br>
             <label for="pague">Pague yo</label>
             <input type="radio" name="pagos" id="pague" value="Yo">
@@ -29,7 +30,8 @@
             <label for="pagaron">Me pagaron</label>
             <input type="radio" name="pagos" id="pagaron" value="Me pagaron">
             <br><label for="quien-pago">Quien pago</label>
-            <br><input type="text" id="quien-pago">
+            <br><input type="text" id="quien-pago" list="lista_pagadores">
+            <datalist id="lista_pagadores"></datalist>
             <br><button type="submit">GUARDAR</button>
         </form>
     </div>
