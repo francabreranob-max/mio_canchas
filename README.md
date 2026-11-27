@@ -60,3 +60,11 @@ Durante el desarrollo del proyecto trabajé con:
 Estado del proyecto
 
 Proyecto funcional en desarrollo, con posibilidad de incorporar nuevas funcionalidades y mejoras en futuras versiones.
+
+Capturas de pantalla
+
+Formulario y sugerencias
+![Formulario y sugerencias](./Captura%20de%20pantalla%20-2026-11-27%2015-48-47.png)
+
+Registro guardado correctamente
+![Confirmación de guardado](./Captura%20de%20pantalla%20-2026-11-27%2015-50-01.png)
